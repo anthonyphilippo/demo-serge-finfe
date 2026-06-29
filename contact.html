@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact &amp; horaires — Serge Finfe, Hamipré (Neufchâteau)</title>
+<meta name="description" content="Contactez Serge Finfe : Chaussée d'Arlon 180, 6840 Hamipré (Neufchâteau). Tél 061 21 43 73. Horaires du magasin et demande de devis gratuit.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="header">
+  <nav class="nav">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">SF</span>
+      <span class="brand-txt"><b>Serge Finfe</b><span>Chauffage · Sanitaire · Énergies</span></span>
+    </a>
+    <ul class="menu">
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="presentation.html">Présentation</a></li>
+      <li><a href="chauffage.html">Chauffage</a></li>
+      <li><a href="sanitaire-ventilation.html">Sanitaire &amp; Ventilation</a></li>
+      <li><a href="energies-renouvelables.html">Énergies vertes</a></li>
+      <li><a class="active" href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <a class="nav-tel" href="tel:+3261214373"><i class="fa-solid fa-phone"></i> 061 21 43 73</a>
+      <button class="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+</header>
+
+<section class="phead">
+  <div class="wrap">
+    <div class="crumb"><a href="index.html">Accueil</a> / Contact</div>
+    <h1>Contactez-nous</h1>
+    <p>Une question, un projet, un dépannage ? Écrivez-nous ou passez au magasin. Nous vous répondons rapidement.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap contact-grid">
+    <!-- Infos -->
+    <div class="reveal">
+      <div class="info-card">
+        <div class="info-row">
+          <div class="ico"><i class="fa-solid fa-location-dot"></i></div>
+          <div><b>Adresse</b><span>Chaussée d'Arlon, 180<br>6840 Hamipré (Neufchâteau)</span></div>
+        </div>
+        <div class="info-row">
+          <div class="ico"><i class="fa-solid fa-phone"></i></div>
+          <div><b>Téléphone</b><a href="tel:+3261214373">061 21 43 73</a></div>
+        </div>
+        <div class="info-row">
+          <div class="ico"><i class="fa-solid fa-fax"></i></div>
+          <div><b>Fax</b><span>061 21 67 26</span></div>
+        </div>
+        <div class="info-row">
+          <div class="ico"><i class="fa-solid fa-globe"></i></div>
+          <div><b>Site web</b><span>www.sergefinfe.be</span></div>
+        </div>
+      </div>
+
+      <h3 style="margin:30px 0 14px">Horaire du magasin</h3>
+      <div class="hours">
+        <div class="row"><b>Lundi</b><span>8h30–12h &amp; 13h30–17h</span></div>
+        <div class="row"><b>Mardi</b><span>8h30–12h &amp; 13h30–17h</span></div>
+        <div class="row"><b>Mercredi</b><span>8h30–12h</span></div>
+        <div class="row"><b>Jeudi</b><span>8h30–12h &amp; 13h30–17h</span></div>
+        <div class="row"><b>Vendredi</b><span>8h30–12h &amp; 13h30–17h</span></div>
+        <div class="row"><b>Samedi</b><span>8h30–12h</span></div>
+        <div class="row closed"><b>Dimanche</b><span>Fermé</span></div>
+      </div>
+    </div>
+
+    <!-- Formulaire -->
+    <div class="reveal">
+      <form class="form" id="contact-form">
+        <h3 style="margin-bottom:18px">Demander un devis gratuit</h3>
+        <div class="field">
+          <label>Société</label>
+          <input type="text" name="societe" placeholder="Optionnel">
+        </div>
+        <div class="two">
+          <div class="field">
+            <label>Prénom *</label>
+            <input type="text" name="prenom" required>
+          </div>
+          <div class="field">
+            <label>Nom *</label>
+            <input type="text" name="nom" required>
+          </div>
+        </div>
+        <div class="two">
+          <div class="field">
+            <label>Téléphone</label>
+            <input type="tel" name="tel">
+          </div>
+          <div class="field">
+            <label>Code postal</label>
+            <input type="text" name="cp">
+          </div>
+        </div>
+        <div class="field">
+          <label>E-mail *</label>
+          <input type="email" name="email" required>
+        </div>
+        <div class="field">
+          <label>Message *</label>
+          <textarea name="message" placeholder="Décrivez votre projet ou votre demande…" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center"><i class="fa-solid fa-paper-plane"></i> Envoyer ma demande</button>
+        <p id="form-ok" style="display:none;color:var(--vert);font-weight:600;margin-top:14px"><i class="fa-solid fa-circle-check"></i> Merci ! Votre message a bien été envoyé (démonstration).</p>
+        <p class="note">Les champs marqués d'un * sont obligatoires. Formulaire de démonstration — à connecter au site final.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- CARTE -->
+<section class="alt" style="padding-top:0">
+  <div class="wrap">
+    <div class="split-media reveal" style="box-shadow:var(--ombre)">
+      <iframe title="Localisation Serge Finfe" src="https://www.openstreetmap.org/export/embed.html?bbox=5.40%2C49.82%2C5.50%2C49.87&layer=mapnik&marker=49.845%2C5.45" style="width:100%;height:360px;border:0" loading="lazy"></iframe>
+    </div>
+    <p class="center note" style="margin-top:12px">Localisation indicative — à ajuster sur le site final.</p>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="index.html" style="margin-bottom:16px">
+          <span class="brand-mark">SF</span>
+          <span class="brand-txt"><b>Serge Finfe</b><span>Chauffage · Sanitaire · Énergies</span></span>
+        </a>
+        <p style="font-size:.93rem;max-width:320px">Sanitaire, chauffage, ventilation, énergies vertes et traitement des eaux. Une entreprise régionale expérimentée depuis 1999.</p>
+      </div>
+      <div>
+        <h4>Nos services</h4>
+        <ul>
+          <li><a href="chauffage.html">Chauffage</a></li>
+          <li><a href="sanitaire-ventilation.html">Sanitaire &amp; Ventilation</a></li>
+          <li><a href="energies-renouvelables.html">Énergies renouvelables</a></li>
+          <li><a href="sanitaire-ventilation.html#eau">Traitement des eaux</a></li>
+          <li><a href="energies-renouvelables.html#diy">Do-it yourself</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <div class="ft-contact">
+          <div><i class="fa-solid fa-location-dot"></i><span>Chaussée d'Arlon, 180<br>6840 Hamipré (Neufchâteau)</span></div>
+          <div><i class="fa-solid fa-phone"></i><a href="tel:+3261214373">061 21 43 73</a></div>
+          <div><i class="fa-solid fa-fax"></i><span>061 21 67 26</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="bar">
+      <span>© 2026 Serge Finfe — Tous droits réservés.</span>
+      <span>Maquette de démonstration · contenu d'exemple à valider</span>
+    </div>
+  </div>
+</footer>
+
+<a class="fab-call" href="tel:+3261214373" aria-label="Appeler"><i class="fa-solid fa-phone"></i></a>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
